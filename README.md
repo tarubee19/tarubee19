@@ -1,29 +1,42 @@
-### Hi, I'm Tarun
+# Tarun Achari
 
-I'm doing a B.Tech (Hons.) at IIT Kharagpur with a micro-specialization in AI & ML. I like building
-ML and LLM systems end to end and then checking, with numbers, whether they actually work:
-fine-tuning and serving small open models, retrieval and agent pipelines that know when to say
-"I don't know", and forecasting models that feed a real decision.
+Mechanical Engineering undergraduate at IIT Kharagpur, with a minor in Artificial Intelligence and Machine Learning. I apply machine learning and signal processing to physiological signals from wearables (PPG and EEG), and I focus on when an estimate can be trusted: signal quality, participant-independent validation and calibrated uncertainty.
 
-#### Projects
+## Research interests
 
-| Project | What it is | Result |
+- Wearable health sensing: PPG signal quality, motion, contact pressure
+- Biomedical signal processing (PPG, EEG) and intelligent biomedical systems
+- Signal reliability and leakage-free, participant-independent evaluation
+- Uncertainty-aware machine learning, including medical imaging
+
+## Selected research projects
+
+| Project | Question | Main finding |
 |---|---|---|
-| [**InstaQuery**](https://github.com/tarubee19/instaquery) | Fine-tunes Qwen2.5-Coder-1.5B with QLoRA for text-to-SQL, compares it with prompting and RAG baselines, serves it with vLLM | Execution accuracy 68.5% → 74.1% on 1,034 Spider questions over unseen databases |
-| [**AutoInsight**](https://github.com/tarubee19/autoinsight) | LangGraph agents that clean a CSV, run the statistics, train a model and write the report; model-written code runs in a locked-down Docker sandbox | 176/176 numbers in generated reports traced to computed results; 7/7 injected faults recovered |
-| [**IT Support Copilot**](https://github.com/tarubee19/Enterprise-IT-Support-Agentic-RAG-Copilot) | Agentic RAG over company documents: graded evidence, labelled web fallback, query rewriting and refusal | 10-node LangGraph workflow behind a FastAPI app with an audit log |
-| [**StockWise**](https://github.com/tarubee19/stockwise) | LightGBM demand forecasts turned into a daily ordering policy and tested in an inventory simulation on Walmart M5 data | 14.8% lower cost than the baseline policy, fill rate 90.5% → 92.6% |
-| [**vol-var-india**](https://github.com/tarubee19/vol-var-india) | Walk-forward volatility forecasting and VaR / ES backtesting for Nifty 50 stocks, with a grounded Q&A assistant | Pooled LightGBM beat the EWMA benchmark on all 16 series (Diebold-Mariano p < 0.001) |
-| [**WashMate AI**](https://github.com/tarubee19/washmate-ai) | Laundry queue for a student hostel: ESP32 relay control, FastAPI backend and an LLM help desk | Hardware + software prototype |
+| [earlobe-ppg-physiology-pressure](https://github.com/tarubee19/earlobe-ppg-physiology-pressure) | Is earlobe PPG a usable basis for blood-pressure sensing? Three pre-registered analyses of public data (Auricle earlobe and finger PPG; WF-PPG wrist PPG). | In a cold-pressor test finger amplitude fell 55% while earlobe amplitude changed +3%. Within people, shorter earlobe pulse arrival time went with higher SBP, with no significant held-out gain. |
+| [wearable-ppg-signal-quality-hr](https://github.com/tarubee19/wearable-ppg-signal-quality-hr) | When can heart rate from an earring-form PPG device be trusted? | Random-window splits understated error by 36% compared with unseen participants. |
+| [pressure-aware-ppg-wfppg](https://github.com/tarubee19/pressure-aware-ppg-wfppg) | Does wrist contact pressure (load-cell units, not arterial pressure) help judge PPG reliability? | No (ΔAUROC −0.0001); pulse amplitude fell as contact pressure rose. |
+| [ppg-bp-tracking-morphology](https://github.com/tarubee19/ppg-bp-tracking-morphology) | Does PPG morphology add to calibration for tracking within-person blood-pressure change? | Lower SBP-change error in the MIMIC- and VitalDB-derived cohorts; see the repository for limitations. |
+| [cardiac-signal-uq](https://github.com/tarubee19/cardiac-signal-uq) | Can finger PPG estimate stroke volume with calibrated uncertainty? | Split-conformal 90% intervals reached 90.5% coverage on a locked test set. |
+| [basil-health-ai-assessment](https://github.com/tarubee19/basil-health-ai-assessment) | What does an EEG motor-imagery model actually use? | Fixing six pipeline defects lowered accuracy from 0.667 to 0.522; an eye-movement cue was driving the result. |
 
-#### What I work with
+## Applied AI/ML and engineering
 
-Python, SQL · PyTorch, scikit-learn, LightGBM · Hugging Face Transformers, PEFT, vLLM ·
-LangGraph, OpenAI and Anthropic APIs, Pinecone · FastAPI, Docker, GitHub Actions
+| Project | What it is |
+|---|---|
+| [InstaQuery](https://github.com/tarubee19/instaquery) | QLoRA fine-tuning of Qwen2.5-Coder-1.5B for text-to-SQL; execution accuracy 68.5% → 74.1% on 1,034 Spider questions |
+| [AutoInsight](https://github.com/tarubee19/autoinsight) | LangGraph agents for CSV analysis with model-written code run in a Docker sandbox |
+| [IT Support Copilot](https://github.com/tarubee19/Enterprise-IT-Support-Agentic-RAG-Copilot) | Agentic RAG with graded evidence, web fallback and refusal |
+| [StockWise](https://github.com/tarubee19/stockwise) | LightGBM demand forecasts turned into an ordering policy; 14.8% lower cost than the baseline policy in simulation |
+| [vol-var-india](https://github.com/tarubee19/vol-var-india) | Walk-forward volatility forecasting and VaR / ES backtesting for Nifty 50 stocks |
+| [WashMate AI](https://github.com/tarubee19/washmate-ai) | ESP32 relay control, FastAPI backend and an LLM help desk for a hostel laundry queue |
 
-#### Outside the editor
+## Skills
 
-Head of Operations at the Aerial Robotics Kharagpur research group. Our team placed 1st of 75 at
-IIT Kharagpur's Platinum Jubilee Innovation Challenge with an autonomous firefighting drone.
+Python, SQL · signal processing (SciPy, WFDB), mixed-effects statistics · PyTorch, scikit-learn, LightGBM · Hugging Face Transformers, PEFT, vLLM · LangGraph, FastAPI, Docker
 
-Email: tarunachari4387@gmail.com
+## Also
+
+Head of Operations at the Aerial Robotics Kharagpur research group. Our team placed 1st of 75 at IIT Kharagpur's Platinum Jubilee Innovation Challenge with an autonomous firefighting drone.
+
+Email: tarunachari.24@kgpian.iitkgp.ac.in · [LinkedIn](https://www.linkedin.com/in/tarun-achari-967521337)
