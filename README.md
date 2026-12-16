@@ -17,27 +17,47 @@ I am interested in developing intelligent systems that connect algorithms with r
 - Mechatronics, Embedded Systems and Sensor Integration
 - Reliable Machine Learning and Uncertainty Estimation
 
-## Selected research projects
+## Selected Research and Technical Projects
 
-| Project | Question | Main finding |
-|---|---|---|
-| [earlobe-ppg-physiology-pressure](https://github.com/tarubee19/earlobe-ppg-physiology-pressure) | How do physiological changes and pulse morphology differ between earlobe and finger PPG? Three pre-registered analyses of public data (Auricle earlobe and finger PPG; WF-PPG wrist PPG). | In a cold-pressor test finger amplitude fell 55% while earlobe amplitude changed +3%. Within people, shorter earlobe pulse arrival time went with higher SBP, with no significant held-out gain. |
-| [wearable-ppg-signal-quality-hr](https://github.com/tarubee19/wearable-ppg-signal-quality-hr) | When can heart rate from an earring-form PPG device be trusted? | Random-window splits understated error by 36% compared with unseen participants. |
-| [pressure-aware-ppg-wfppg](https://github.com/tarubee19/pressure-aware-ppg-wfppg) | Does wrist contact pressure (load-cell units, not arterial pressure) help judge PPG reliability? | Characterised pressure-associated changes in PPG pulse morphology and amplitude, examining their implications for signal quality. |
-| [ppg-bp-tracking-morphology](https://github.com/tarubee19/ppg-bp-tracking-morphology) | Does PPG morphology add to calibration for tracking within-person blood-pressure change? | Lower SBP-change error in the MIMIC- and VitalDB-derived cohorts; see the repository for limitations. |
-| [cardiac-signal-uq](https://github.com/tarubee19/cardiac-signal-uq) | Can finger PPG estimate stroke volume with calibrated uncertainty? | Split-conformal 90% intervals reached 90.5% coverage on a locked test set. |
-| [basil-health-ai-assessment](https://github.com/tarubee19/basil-health-ai-assessment) | What does an EEG motor-imagery model actually use? | Fixing six pipeline defects lowered accuracy from 0.667 to 0.522; an eye-movement cue was driving the result. |
+**BIOMEDICAL SIGNAL PROCESSING · WEARABLE SENSING · APPLIED ML**
 
-## Applied AI/ML and engineering
+### 01 — [Reliability-Aware Heart-Rate Estimation from Wearable Earlobe PPG](https://github.com/tarubee19/wearable-ppg-signal-quality-hr)
 
-| Project | What it is |
-|---|---|
-| [InstaQuery](https://github.com/tarubee19/instaquery) | QLoRA fine-tuning of Qwen2.5-Coder-1.5B for text-to-SQL; execution accuracy 68.5% → 74.1% on 1,034 Spider questions |
-| [AutoInsight](https://github.com/tarubee19/autoinsight) | LangGraph agents for CSV analysis with model-written code run in a Docker sandbox |
-| [IT Support Copilot](https://github.com/tarubee19/Enterprise-IT-Support-Agentic-RAG-Copilot) | Agentic RAG with graded evidence, web fallback and refusal |
-| [StockWise](https://github.com/tarubee19/stockwise) | LightGBM demand forecasts turned into an ordering policy; 14.8% lower cost than the baseline policy in simulation |
-| [vol-var-india](https://github.com/tarubee19/vol-var-india) | Walk-forward volatility forecasting and VaR / ES backtesting for Nifty 50 stocks |
-| [WashMate AI](https://github.com/tarubee19/washmate-ai) | ESP32 relay control, FastAPI backend and an LLM help desk for a hostel laundry queue |
+**Research question:** How do signal quality and motion affect heart-rate estimation from wearable earlobe PPG, and can multimodal sensing improve estimation reliability?
+
+**Key results:** Analysed 692,577 windows from 20 participants. PPG–accelerometer fusion reduced participant-level HR MAE from 2.63 to 2.37 bpm. Quality-aware rejection further reduced retained-window error to 1.92 bpm at 75% coverage. Random-window evaluation understated error by 36% compared with participant-independent evaluation.
+
+### 02 — [Contact-Pressure Effects on PPG Morphology and Signal Reliability](https://github.com/tarubee19/pressure-aware-ppg-wfppg)
+
+**Research question:** How does contact pressure relate to PPG waveform morphology, and does pressure provide additional information for assessing HR-estimation reliability?
+
+**Key results:** Characterised pressure-associated changes in pulse amplitude and waveform timing across 27 participants. Evaluated the incremental contribution of pressure to participant-independent reliability classification.
+
+### 03 — [Incremental Value of PPG Morphology for Blood-Pressure Change Tracking](https://github.com/tarubee19/ppg-bp-tracking-morphology)
+
+**Research question:** Does PPG morphology improve within-participant BP-change prediction beyond calibration BP, elapsed time and heart rate?
+
+**Key results:** Adding morphology reduced test SBP-change MAE by 1.15 mmHg in the MIMIC-derived cohort and 2.05 mmHg in VitalDB. The improvement was more robust in VitalDB, with further validation needed for the MIMIC result.
+
+**EEG ANALYSIS · DEEP LEARNING · MODEL RELIABILITY**
+
+### 04 — [Sampling-Rate Sensitivity of EEG Features](https://github.com/tarubee19/CalmSync-Re-Sampling-Task)
+
+**Research question:** How does digital resampling affect EEG feature extraction and the availability of frequency-dependent features?
+
+**Key results:** Conducted a 10-participant pilot using OpenNeuro ds004148, comparing 500 Hz EEG with digitally resampled signals. Identified sampling-rate-sensitive features, including Hjorth complexity and wavelet entropy, while most band-power features remained stable over the tested rates.
+
+### 05 — [EEG Motor-Imagery Pipeline Audit and Model Evaluation](https://github.com/tarubee19/basil-health-ai-assessment)
+
+**Research question:** How do preprocessing, experimental design and cue-related artefacts affect EEG motor-imagery decoding?
+
+**Key results:** Identified six pipeline defects and investigated cue-related ocular artefacts that inflated apparent decoding performance. Compared CNN, transformer and classical approaches under subject-level evaluation.
+
+### 06 — [PPG-Based Stroke-Volume Estimation with Calibrated Uncertainty](https://github.com/tarubee19/cardiac-signal-uq)
+
+**Research question:** Can finger PPG provide additional information for estimating cardiac stroke volume, and how reliably can predictions generalise to unseen patients?
+
+**Key results:** Evaluated PPG-based stroke-volume estimation against a demographics baseline using patient-independent validation. Split-conformal 90% prediction intervals achieved 90.5% empirical coverage on the locked test set.
 
 ## Skills
 
